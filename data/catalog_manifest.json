@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-23T14:30:53+00:00",
+  "updated_at": "2026-11-30T15:17:57+00:00",
   "catalogs": {
     "PS3_GAMES.tsv": {
       "rows": 7954,
       "valid_urls": 5798,
-      "added": 4,
+      "added": 0,
       "improved": 0,
       "sha256": "ed34217817e78a4b943ab8f8d4485bc9325aae6f172c4e53840ae4a9406ac0e7",
       "sources": [
@@ -12,7 +12,7 @@
           "url": "https://nopaystation.com/tsv/PS3_GAMES.tsv",
           "status": "ok",
           "rows": 7914,
-          "added": 4,
+          "added": 0,
           "improved": 0
         }
       ]
@@ -52,16 +52,16 @@
     "PS3_THEMES.tsv": {
       "rows": 851,
       "valid_urls": 844,
-      "added": 3,
-      "improved": 1,
+      "added": 0,
+      "improved": 0,
       "sha256": "357e59e3066b4e559024c0d629a1859c0677153ea47058588dc6b81c942cb73e",
       "sources": [
         {
           "url": "https://nopaystation.com/tsv/PS3_THEMES.tsv",
           "status": "ok",
           "rows": 814,
-          "added": 3,
-          "improved": 1
+          "added": 0,
+          "improved": 0
         }
       ]
     },
@@ -69,7 +69,7 @@
       "rows": 1368,
       "valid_urls": 1343,
       "added": 0,
-      "improved": 1,
+      "improved": 0,
       "sha256": "e62326e8639fc6bce5c0139cf6ac612e653cf82db0b54b84f91287ef04f3583d",
       "sources": [
         {
@@ -77,14 +77,14 @@
           "status": "ok",
           "rows": 1071,
           "added": 0,
-          "improved": 1
+          "improved": 0
         }
       ]
     },
     "PS3_DLCS.tsv": {
       "rows": 11981,
       "valid_urls": 11919,
-      "added": 6,
+      "added": 0,
       "improved": 0,
       "sha256": "cb28de5860eebc1f2f3e493c78058629b17f932a58771a0e9e1805322c93dc1e",
       "sources": [
@@ -92,7 +92,7 @@
           "url": "https://nopaystation.com/tsv/PS3_DLCS.tsv",
           "status": "ok",
           "rows": 9496,
-          "added": 6,
+          "added": 0,
           "improved": 0
         }
       ]
@@ -292,18 +292,18 @@
   },
   "pending": {
     "PS3_GAMES.tsv": {
-      "rows": 1780,
-      "valid_urls": 1555,
-      "added": 0,
-      "improved": 0,
-      "sha256": "11d7731b21530360d3f0ed79565b25e3db64ee911c2d4426a2eafd259f9abf21",
+      "rows": 1785,
+      "valid_urls": 1560,
+      "added": 5,
+      "improved": 6,
+      "sha256": "d21d2d648312970dae17711b88081599da87f2f5bf96b0fcdbe27e3b5166ffd6",
       "sources": [
         {
           "url": "https://nopaystation.com/tsv/pending/PS3_GAMES.tsv",
           "status": "ok",
-          "rows": 2033,
-          "added": 0,
-          "improved": 0
+          "rows": 2038,
+          "added": 5,
+          "improved": 6
         }
       ]
     },
@@ -342,7 +342,7 @@
     "PS3_THEMES.tsv": {
       "rows": 1290,
       "valid_urls": 1285,
-      "added": 3,
+      "added": 0,
       "improved": 0,
       "sha256": "dabe4bdeca305e819833f21cb913509bd2d438bfe695ce64365853fb295ac1c7",
       "sources": [
@@ -350,7 +350,7 @@
           "url": "https://nopaystation.com/tsv/pending/PS3_THEMES.tsv",
           "status": "ok",
           "rows": 1283,
-          "added": 3,
+          "added": 0,
           "improved": 0
         }
       ]
@@ -372,18 +372,18 @@
       ]
     },
     "PS3_DLCS.tsv": {
-      "rows": 16650,
-      "valid_urls": 16520,
-      "added": 2,
-      "improved": 0,
-      "sha256": "3928007e95e9bab941d7caf9084b264044ee413ea77d6abe7320623234d7edb7",
+      "rows": 16658,
+      "valid_urls": 16528,
+      "added": 8,
+      "improved": 31,
+      "sha256": "a1b5e7a54e15f31ec83934628cfb55512537f653081fc56e672975bd768ea33e",
       "sources": [
         {
           "url": "https://nopaystation.com/tsv/pending/PS3_DLCS.tsv",
           "status": "ok",
-          "rows": 16765,
-          "added": 2,
-          "improved": 0
+          "rows": 16773,
+          "added": 8,
+          "improved": 31
         }
       ]
     },
@@ -470,7 +470,7 @@
     "PSV_GAMES.tsv": {
       "rows": 152,
       "valid_urls": 113,
-      "added": 1,
+      "added": 0,
       "improved": 0,
       "sha256": "cdca6e1d81faf8c9dda60e2f0851445f7c6d66e046195250bc87c6b10b48b4b2",
       "sources": [
@@ -478,7 +478,7 @@
           "url": "https://nopaystation.com/tsv/pending/PSV_GAMES.tsv",
           "status": "ok",
           "rows": 147,
-          "added": 1,
+          "added": 0,
           "improved": 0
         }
       ]
@@ -532,17 +532,17 @@
       ]
     },
     "PSV_DLCS.tsv": {
-      "rows": 4322,
-      "valid_urls": 4205,
-      "added": 0,
+      "rows": 4323,
+      "valid_urls": 4206,
+      "added": 1,
       "improved": 0,
-      "sha256": "7284cf3c96542cf32760818f07fa8d68c62836cb06c8d2bd14ad700df13a077a",
+      "sha256": "bb2663c3a63e0ee64d1e4e59cc643283a0ff04cc362b65ad7b69cc0202e00c64",
       "sources": [
         {
           "url": "https://nopaystation.com/tsv/pending/PSV_DLCS.tsv",
           "status": "ok",
-          "rows": 6063,
-          "added": 0,
+          "rows": 6064,
+          "added": 1,
           "improved": 0
         }
       ]
